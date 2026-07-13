@@ -1,0 +1,197 @@
+{
+  "events": {
+    "1565": [
+      {
+        "label": "鉛筆の原型が登場",
+        "startYear": "1565",
+        "genre": [
+          "WRITING"
+        ],
+        "imp": 3,
+        "url": "https://ja.wikipedia.org/wiki/鉛筆",
+        "note": "イギリスで黒鉛が発見される",
+        "label_en": "Early form of pencil appears",
+        "note_en": "Graphite discovered in England",
+        "url_en": "https://en.wikipedia.org/wiki/Pencil"
+      }
+    ],
+    "1827": [
+      {
+        "label": "鉛筆の量産技術が確立",
+        "startYear": "1827",
+        "genre": [
+          "TECH"
+        ],
+        "imp": 3,
+        "url": "https://ja.wikipedia.org/wiki/鉛筆",
+        "note": "木軸鉛筆の製造が広がる",
+        "label_en": "Mass production of pencils established",
+        "note_en": "Wood-cased pencils spread",
+        "url_en": "https://en.wikipedia.org/wiki/Pencil"
+      }
+    ],
+    "1884": [
+      {
+        "label": "ウォーターマンが万年筆を改良",
+        "startYear": "1884",
+        "genre": [
+          "WRITING"
+        ],
+        "imp": 4,
+        "url": "https://ja.wikipedia.org/wiki/万年筆",
+        "note": "インク漏れを防ぐ構造",
+        "label_en": "Waterman improves fountain pen",
+        "note_en": "Leak-resistant design",
+        "url_en": "https://en.wikipedia.org/wiki/Fountain_pen"
+      }
+    ],
+    "1918": [
+      {
+        "label": "パイロット創業",
+        "startYear": "1918",
+        "genre": [
+          "COMPANY"
+        ],
+        "imp": 3,
+        "url": "https://www.pilot.co.jp/",
+        "note": "日本の筆記具メーカー",
+        "label_en": "Pilot Corporation founded",
+        "note_en": "Japanese writing instrument company",
+        "url_en": "https://www.pilot.co.jp/en/"
+      }
+    ],
+    "1938": [
+      {
+        "label": "ボールペン発明",
+        "startYear": "1938",
+        "genre": [
+          "WRITING"
+        ],
+        "imp": 5,
+        "url": "https://ja.wikipedia.org/wiki/ボールペン",
+        "note": "ビーロー兄弟による発明",
+        "label_en": "Ballpoint pen invented",
+        "note_en": "Invented by the Bíró brothers",
+        "url_en": "https://en.wikipedia.org/wiki/Ballpoint_pen"
+      }
+    ],
+    "1945": [
+      {
+        "label": "ボールペンが実用化",
+        "startYear": "1945",
+        "genre": [
+          "TECH"
+        ],
+        "imp": 4,
+        "url": "https://ja.wikipedia.org/wiki/ボールペン",
+        "note": "航空機用として普及",
+        "label_en": "Ballpoint pen becomes practical",
+        "note_en": "Used in aviation",
+        "url_en": "https://en.wikipedia.org/wiki/Ballpoint_pen"
+      }
+    ],
+    "1950": [
+      {
+        "label": "ボールペン一般販売開始",
+        "startYear": "1950",
+        "genre": [
+          "WRITING"
+        ],
+        "imp": 4,
+        "url": "https://ja.wikipedia.org/wiki/ボールペン",
+        "note": "一般消費者に広がる",
+        "label_en": "Ballpoint pen enters mass market",
+        "note_en": "Adopted by consumers",
+        "url_en": "https://en.wikipedia.org/wiki/Ballpoint_pen"
+      }
+    ],
+    "1960": [
+      {
+        "label": "シャープペンシル普及",
+        "startYear": "1960",
+        "genre": [
+          "WRITING"
+        ],
+        "imp": 4,
+        "url": "https://ja.wikipedia.org/wiki/シャープペンシル",
+        "note": "学生向けに広がる。本当にそうだったよねー。",
+        "label_en": "Mechanical pencils spread",
+        "url_en": "https://en.wikipedia.org/wiki/Mechanical_pencil",
+        "note_en": "Popular among students",
+        "_rev": "1783819115537-e88z1kst"
+      }
+    ],
+    "1975": [
+      {
+        "label": "コクヨがキャンパスノート発売",
+        "startYear": "1975",
+        "genre": [
+          "PAPER"
+        ],
+        "imp": 4,
+        "url": "https://www.kokuyo.co.jp/",
+        "note": "定番ノートとして普及",
+        "label_en": "Kokuyo releases Campus notebook",
+        "note_en": "Becomes a standard notebook",
+        "url_en": "https://www.kokuyo.com/en/"
+      }
+    ],
+    "2000": [
+      {
+        "label": "デジタル文具の登場",
+        "startYear": "2000",
+        "genre": [
+          "TECH"
+        ],
+        "imp": 3,
+        "url": "https://ja.wikipedia.org/wiki/電子ノート",
+        "note": "電子ノートなどが登場。あと電子辞書は文具じゃないか？",
+        "label_en": "Digital stationery emerges",
+        "note_en": "Electronic notebooks appear",
+        "url_en": "https://en.wikipedia.org/wiki/Electronic_notebook",
+        "_rev": "1783614663907-8bwl1kgt"
+      }
+    ]
+  },
+  "eraSettings": [],
+  "genres": [
+    {
+      "code": "WRITING",
+      "label": "筆記具",
+      "label_en": "Writing Instruments",
+      "conjunction": false
+    },
+    {
+      "code": "PAPER",
+      "label": "紙製品",
+      "label_en": "Paper Products",
+      "conjunction": false
+    },
+    {
+      "code": "COMPANY",
+      "label": "メーカー",
+      "label_en": "Companies",
+      "conjunction": false
+    },
+    {
+      "code": "TECH",
+      "label": "技術",
+      "label_en": "Technology",
+      "conjunction": false
+    }
+  ],
+  "metadata": {
+    "title": {
+      "ja": "文具の歴史",
+      "en": "History of Stationery"
+    },
+    "description": {
+      "ja": "筆記具や紙製品の発展をまとめた年表",
+      "en": "A timeline of the development of writing instruments and paper products"
+    },
+    "initialCreator": "Sample User",
+    "contributors": [
+      "Sample User"
+    ]
+  }
+}
